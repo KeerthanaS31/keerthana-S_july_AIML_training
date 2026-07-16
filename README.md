@@ -1,1 +1,0 @@
-# keerthana-S_july_AIML_training
